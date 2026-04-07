@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-sage text-slate-800 font-sans antialiased overflow-x-hidden;
+  }
+}
+
+@layer components {
+  /* Ultra-rounded glass cards with subtle white borders */
+  .glass-card {
+    @apply bg-white/40 backdrop-blur-md border border-white/60 rounded-[32px] shadow-[0_8px_30px_rgb(0,0,0,0.04)];
+  }
+
+  .glass-card-dark {
+    @apply bg-forest/90 backdrop-blur-xl border border-white/10 rounded-[32px] shadow-xl text-white;
+  }
+
+  .primary-btn {
+    @apply px-8 py-3 bg-forest text-white font-semibold rounded-full shadow-lg shadow-forest/30 hover:shadow-forest/50 hover:bg-forest-light transition-all duration-300;
+  }
+
+  .secondary-btn {
+    @apply px-8 py-3 bg-white text-forest font-semibold rounded-full border border-forest/10 shadow-sm hover:bg-mint-light transition-all duration-300;
+  }
+
+  .pill-badge {
+    @apply px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider backdrop-blur-md;
+  }
+}
