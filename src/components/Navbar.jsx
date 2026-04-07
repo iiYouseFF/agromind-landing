@@ -17,9 +17,16 @@ export default function Navbar() {
           
           <div className="hidden md:flex space-x-8">
             {['Ecosystem', 'Sensors', 'AI Insights', 'Architecture'].map((item) => (
-              <a key={item} href={`#${item.toLowerCase().replace(' ', '-')}`} className="text-forest font-medium hover:text-forest-light transition-colors">
+              <button 
+                key={item} 
+                onClick={(e) => {
+                  e.preventDefault();
+                  document.getElementById(item.toLowerCase().replace(' ', '-'))?.scrollIntoView({ behavior: 'smooth' });
+                }}
+                className="text-forest font-medium hover:text-forest-light transition-colors"
+              >
                 {item}
-              </a>
+              </button>
             ))}
           </div>
 

@@ -11,6 +11,7 @@ export default function LiveTicker() {
 
   return (
     <motion.div 
+      id="sensors"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ delay: 1, duration: 1 }}

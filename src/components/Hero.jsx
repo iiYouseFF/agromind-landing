@@ -4,7 +4,7 @@ import { Activity, Zap, Info } from 'lucide-react';
 
 export default function Hero() {
   return (
-    <section className="pt-32 pb-16 lg:pt-48 lg:pb-32 px-6 lg:px-8 max-w-7xl mx-auto overflow-hidden">
+    <section id="ai-insights" className="pt-32 pb-16 lg:pt-48 lg:pb-32 px-6 lg:px-8 max-w-7xl mx-auto overflow-hidden">
       <div className="grid lg:grid-cols-2 gap-16 items-center">
         
         {/* Left Column - Image + Widgets */}
