@@ -86,8 +86,18 @@ export default function Hero() {
           </p>
           
           <div className="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 pt-4">
-            <button className="primary-btn">Explore Ecosystem</button>
-            <button className="secondary-btn">View Architecture</button>
+            <button 
+              onClick={() => document.getElementById('ecosystem')?.scrollIntoView({ behavior: 'smooth' })}
+              className="primary-btn"
+            >
+              Explore Ecosystem
+            </button>
+            <button 
+              onClick={() => document.getElementById('architecture')?.scrollIntoView({ behavior: 'smooth' })}
+              className="secondary-btn"
+            >
+              View Architecture
+            </button>
           </div>
         </motion.div>
         

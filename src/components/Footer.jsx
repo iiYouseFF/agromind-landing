@@ -17,12 +17,18 @@ export default function Footer() {
         </div>
         
         <div className="relative z-10 flex flex-col sm:flex-row gap-4 shrink-0">
-          <button className="px-8 py-4 bg-white text-forest font-bold rounded-full shadow-xl hover:scale-105 transition-transform duration-300">
+          <button 
+            onClick={() => alert("Redirecting to Demo Calendar System... [Demo View]")}
+            className="px-8 py-4 bg-white text-forest font-bold rounded-full shadow-xl hover:scale-105 transition-transform duration-300"
+          >
             Schedule Demo
           </button>
-          <button className="px-8 py-4 bg-mint/10 text-mint border border-mint/20 font-bold rounded-full hover:bg-mint/20 transition-colors duration-300 relative overflow-hidden backdrop-blur-md">
+          <a 
+            href="mailto:engineering@agromind.local"
+            className="px-8 py-4 bg-mint/10 text-mint border border-mint/20 font-bold rounded-full hover:bg-mint/20 transition-colors duration-300 relative overflow-hidden backdrop-blur-md flex items-center justify-center"
+          >
             Contact Engineering
-          </button>
+          </a>
         </div>
       </div>
 

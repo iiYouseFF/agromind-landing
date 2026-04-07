@@ -24,7 +24,10 @@ export default function Navbar() {
           </div>
 
           <div className="flex items-center justify-end">
-            <button className="px-6 py-2.5 bg-forest text-white font-semibold rounded-full shadow-[0_0_15px_rgba(6,78,59,0.4)] hover:shadow-[0_0_25px_rgba(6,78,59,0.7)] hover:bg-forest-light transition-all duration-300">
+            <button 
+              onClick={() => alert("Initializing Secure Console Environment... [Demo View]")}
+              className="px-6 py-2.5 bg-forest text-white font-semibold rounded-full shadow-[0_0_15px_rgba(6,78,59,0.4)] hover:shadow-[0_0_25px_rgba(6,78,59,0.7)] hover:bg-forest-light transition-all duration-300"
+            >
               Launch Console
             </button>
           </div>
